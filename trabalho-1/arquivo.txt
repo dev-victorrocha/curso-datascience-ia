@@ -1,0 +1,8 @@
+Nome do dataset: pokemon.csv
+O dataset reúne as principais estatísticas dos pokémons da primeira geração da franquia de jogos
+O arquivo possui 166 linhas e 13 colunasDados da coluna Attack: Valor máximo: 190.0. Valor mínimo: 5.0. Média aritmética: 76.64. Valores válidos: 166
+Dados da coluna Defense: Valor máximo: 180.0. Valor mínimo: 5.0. Média aritmética: 70.86. Valores válidos: 166
+Filtro 1 - Pokémons com o tipo Fire e Attack maior que 100. Quantidade de registros: 4
+Filtro 2 - Pokémons com Defense maior que 80 e Sp. Defense maior que 80: Quantidade de registros: 20
+Filtro 3 - Pokémons com tipo Bug ou Attack menor do que a média (76.64): Quantidade de registros: 94
+Analisando o dataset percebi que existem muitos pokémons com attack menor do que a média e que não são necessariamente do tipo inseto, o que pra mim foi inesperado. Também percebi que é muito díficil lidar com dados, mesmo que simples, sem utilizar bibliotecas como Pandas ou Numpy, foi meio estressante.
