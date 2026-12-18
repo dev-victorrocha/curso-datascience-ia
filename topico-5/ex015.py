@@ -1,4 +1,10 @@
 import pandas as pd
 df = pd.read_csv('jogos.csv')
-media_genero = df.groupby('genero')['nota'].mean
-print(media_genero)
+media_genero = df.groupby('genero')['nota'].mean()
+print(media_genero.sort_values(ascending=False))
+preco_medio_plataforma = df.groupby('plataforma')['preco'].mean()
+print(preco_medio_plataforma)
+jogos_ano = df['ano'].value_counts()
+print(jogos_ano)
+estasticas_genero = df.groupby('genero')['preco'].agg(['min', 'max'])
+print(estasticas_genero)
