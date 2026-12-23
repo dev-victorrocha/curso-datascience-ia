@@ -4,7 +4,7 @@ import pandas as pd
 import numpy as np
 
 # Aplicar estilo padrão do Seaborn (melhora todos os gráficos)
-sns.set_theme(style='whitegrid')   # estilos: darkgrid, whitegrid, dark, white, ticks
+'''sns.set_theme(style='whitegrid')   # estilos: darkgrid, whitegrid, dark, white, ticks'''
 dados = pd.DataFrame({
     'Produto': ['A', 'A', 'B', 'B', 'C', 'C'] * 5,
     'Vendas': np.random.randint(50, 300, 30),
