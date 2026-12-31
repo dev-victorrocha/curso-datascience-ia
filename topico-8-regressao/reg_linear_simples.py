@@ -7,7 +7,7 @@ from sklearn.metrics import mean_absolute_error # para avaliar o modelo
 caminho_pasta = 'C:/Users/Usuario/OneDrive/Área de Trabalho/curso-datascience-ia/topico-8-regressao/regressao linear/'
 df = pd.read_csv(caminho_pasta + 'Student_Performance.csv')
 
-X = df[['Hours Studied']] # features
+X = df[['Hours Studied']] # features - reg. linear simples só tem 1
 Y = df['Performance Index'] # target
 X_treino, X_teste, Y_treino, Y_teste = train_test_split(X, Y, random_state=42, test_size=0.2) # separação em treino e teste
 print(f'Amostras de treino: {len(X_treino)}')
@@ -39,3 +39,4 @@ plt.show()
 
 # pq passar um vetor 2D nas features? R - O Sklearn espera que seja passado um dataframe para as features
 # como interpretar o MAE? R - Ele mostra quanto, em média, as previsões se afastam da média, não existe um valor universal aceito, mas quanto menor, melhor
+# se fossem passadas mais features, o modelo atribuiria um peso a cada feature e aprenderia a ajustar esses pesos, assim se tornando uma regressão linear múltipla. Processo de Backward Elimination serviria para eliminar features que não influenciam na predição final

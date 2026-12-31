@@ -1,0 +1,8 @@
+1. REGRESSÃO LINEAR SIMPLES - LinearRegression()
+Cria a reta que melhor se ajusta aos dados. Usa uma feature pra prever uma target. MAE serve para avaliar, pode errar muito, mdelo de regressão mais simples
+
+2. REGRESSÃO LINEAR MÚLTIPLA - LinearRegression()
+Mesma intuição da regressão linear simples, mas utiliza várias features para prever uma target. Dados reais se aproximam mais de curvas, por isso em grande parte das vezes regressões lineares não são boas para previsões. Cada feature tem um peso atribuido, o modelo aprende justamente esses pesos.
+Para chamar é a mesma coisa da Regressão Linear Simples, mas passa mais features para X.
+
+Backward Elimination - import statsmodels.formula.api as sm - elimina features que não influenciam na predição do modelo. A biblioteca retorna p-valores, que mostram o quanto o efeito de uma feature NÃO influencia sobre a predição. Se o p-valor for maior do que 0.05, a feature é removida e o modelo é treinado novamente sem ela. O processo é repetido até que todos os p-valores estejam dentro do escopo permitido
